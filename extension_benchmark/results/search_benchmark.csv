@@ -1,0 +1,11 @@
+Group,Scenario,Layout,Algorithm,Detail,Episodes,Runs,Average Score,Win Rate (%),Path Length/Steps,Nodes Expanded,Execution Time (s),Peak Memory (MB),Score Std
+Search,Single-Goal Maze Navigation,large_25x25,DFS,Graph Search (Stack),0,20,352.0,100.0,158.0,205.0,0.00051,0.0438,
+Search,Single-Goal Maze Navigation,large_25x25,BFS,Graph Search (Queue),0,20,446.0,100.0,64.0,244.0,0.00056,0.0246,
+Search,Single-Goal Maze Navigation,large_25x25,UCS,PriorityQueue g(n),0,20,446.0,100.0,64.0,244.0,0.000611,0.0246,
+Search,Single-Goal Maze Navigation,large_25x25,A* (Manhattan),f(n)=g(n)+Manhattan,0,20,446.0,100.0,64.0,196.0,0.000517,0.0249,
+Search,Single-Goal Maze Navigation,large_25x25,A* (ALT Landmark),"f(n)=g(n)+ALT(4 landmarks, pre=1.0ms)",0,20,446.0,100.0,64.0,72.0,0.00115,0.0465,
+Search,Single-Goal Maze Navigation,xlarge_35x35,DFS,Graph Search (Stack),0,20,344.0,100.0,166.0,252.0,0.00058,0.0457,
+Search,Single-Goal Maze Navigation,xlarge_35x35,BFS,Graph Search (Queue),0,20,432.0,100.0,78.0,619.0,0.001434,0.0643,
+Search,Single-Goal Maze Navigation,xlarge_35x35,UCS,PriorityQueue g(n),0,20,432.0,100.0,78.0,619.0,0.001631,0.0646,
+Search,Single-Goal Maze Navigation,xlarge_35x35,A* (Manhattan),f(n)=g(n)+Manhattan,0,20,432.0,100.0,78.0,367.0,0.00102,0.0721,
+Search,Single-Goal Maze Navigation,xlarge_35x35,A* (ALT Landmark),"f(n)=g(n)+ALT(4 landmarks, pre=1.8ms)",0,20,432.0,100.0,78.0,87.0,0.002237,0.1514,

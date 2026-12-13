@@ -1,0 +1,15 @@
+Group,Scenario,Layout,Algorithm,Detail,Episodes,Runs,Average Score,Win Rate (%),Path Length/Steps,Nodes Expanded,Execution Time (s),Peak Memory (MB),Score Std
+Multiagent,"30x30 (4 Ghosts, 4-step rollout)",complex_ghosts_30x30,Reflex,"ghosts=4, max_steps=4",0,3,16.0,0.0,4.0,14.0,0.0044,0.0305,0.0
+Multiagent,"30x30 (4 Ghosts, 4-step rollout)",complex_ghosts_30x30,Minimax (d=2),"ghosts=4, max_steps=4",0,3,16.0,0.0,4.0,18175.67,2.3646,0.051,0.0
+Multiagent,"30x30 (4 Ghosts, 4-step rollout)",complex_ghosts_30x30,Alpha-Beta (d=2),"ghosts=4, max_steps=4",0,3,16.0,0.0,4.0,12436.33,1.6263,0.0513,0.0
+Multiagent,"30x30 (4 Ghosts, 4-step rollout)",complex_ghosts_30x30,Expectimax (d=2),"ghosts=4, max_steps=4",0,3,16.0,0.0,4.0,18175.67,2.3867,0.0507,0.0
+Multiagent,"30x30 (2 Ghosts, 6-step rollout)",complex_ghosts_30x30,Reflex,"ghosts=2, max_steps=6",0,3,34.0,0.0,6.0,20.0,0.0055,0.0275,0.0
+Multiagent,"30x30 (2 Ghosts, 6-step rollout)",complex_ghosts_30x30,Minimax (d=2),"ghosts=2, max_steps=6",0,3,24.0,0.0,6.0,2189.0,0.3071,0.0429,0.0
+Multiagent,"30x30 (2 Ghosts, 6-step rollout)",complex_ghosts_30x30,Alpha-Beta (d=2),"ghosts=2, max_steps=6",0,3,24.0,0.0,6.0,1524.0,0.2057,0.0433,0.0
+Multiagent,"30x30 (2 Ghosts, 6-step rollout)",complex_ghosts_30x30,Alpha-Beta (d=3),"ghosts=2, max_steps=6",0,3,14.0,0.0,6.0,11990.0,1.6159,0.0564,0.0
+Multiagent,"30x30 (2 Ghosts, 6-step rollout)",complex_ghosts_30x30,Expectimax (d=2),"ghosts=2, max_steps=6",0,3,24.0,0.0,6.0,2189.0,0.3108,0.0425,0.0
+Multiagent,Full Game (2 Ghosts),smallClassic,Reflex,"ghosts=2, max_steps=250",0,20,1329.9,80.0,111.6,376.45,0.0292,0.0155,557.5
+Multiagent,Full Game (2 Ghosts),smallClassic,Minimax (d=2),"ghosts=2, max_steps=250",0,20,1371.05,80.0,111.95,15138.7,0.5656,0.0349,515.5
+Multiagent,Full Game (2 Ghosts),smallClassic,Alpha-Beta (d=2),"ghosts=2, max_steps=250",0,20,1371.05,80.0,111.95,9844.85,0.3572,0.036,515.5
+Multiagent,Full Game (2 Ghosts),smallClassic,Alpha-Beta (d=3),"ghosts=2, max_steps=250",0,20,1414.55,85.0,125.95,58908.35,2.0987,0.0391,482.7
+Multiagent,Full Game (2 Ghosts),smallClassic,Expectimax (d=2),"ghosts=2, max_steps=250",0,20,1540.5,90.0,110.0,14555.0,0.5283,0.037,342.2

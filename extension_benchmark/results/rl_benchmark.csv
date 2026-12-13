@@ -1,0 +1,29 @@
+Group,Scenario,Layout,Algorithm,Detail,Episodes,Runs,Average Score,Win Rate (%),Path Length/Steps,Nodes Expanded,Execution Time (s),Peak Memory (MB),Score Std
+RL,Convergence (smallGrid),smallGrid,Tabular Q-Learning,"ghosts=1, test_runs=100",0,100,-508.97,0.0,9.67,0,0.0,0.0,4.1
+RL,Convergence (smallGrid),smallGrid,Tabular Q-Learning,"ghosts=1, test_runs=100",25,100,-509.45,0.0,9.75,205,0.0959,0.1976,4.0
+RL,Convergence (smallGrid),smallGrid,Tabular Q-Learning,"ghosts=1, test_runs=100",50,100,-510.84,0.0,11.44,392,0.2082,0.3266,3.5
+RL,Convergence (smallGrid),smallGrid,Tabular Q-Learning,"ghosts=1, test_runs=100",100,100,-510.51,0.0,12.31,660,0.4608,0.5187,6.2
+RL,Convergence (smallGrid),smallGrid,Tabular Q-Learning,"ghosts=1, test_runs=100",200,100,-342.89,17.0,20.19,1256,0.8135,1.0314,383.0
+RL,Convergence (smallGrid),smallGrid,Tabular Q-Learning,"ghosts=1, test_runs=100",400,100,-220.68,29.0,22.78,2308,1.9516,1.8846,461.5
+RL,Convergence (smallGrid),smallGrid,Tabular Q-Learning,"ghosts=1, test_runs=100",600,100,-48.86,46.0,23.36,3014,3.2246,2.3328,504.8
+RL,Convergence (smallGrid),smallGrid,Tabular Q-Learning,"ghosts=1, test_runs=100",800,100,-87.23,42.0,21.43,3543,4.5699,2.6796,500.6
+RL,Convergence (smallGrid),smallGrid,Tabular Q-Learning,"ghosts=1, test_runs=100",1000,100,241.54,75.0,25.96,3886,5.8835,3.0668,442.3
+RL,Convergence (smallGrid),smallGrid,Approximate Q-Learning,"ghosts=1, test_runs=100",0,100,-508.97,0.0,9.67,0,0.0,0.0,4.1
+RL,Convergence (smallGrid),smallGrid,Approximate Q-Learning,"ghosts=1, test_runs=100",25,100,251.37,75.0,16.13,4,0.1084,0.0065,438.3
+RL,Convergence (smallGrid),smallGrid,Approximate Q-Learning,"ghosts=1, test_runs=100",50,100,251.37,75.0,16.13,4,0.2252,0.0065,438.3
+RL,Convergence (smallGrid),smallGrid,Approximate Q-Learning,"ghosts=1, test_runs=100",100,100,251.37,75.0,16.13,4,0.4291,0.0066,438.3
+RL,Convergence (smallGrid),smallGrid,Approximate Q-Learning,"ghosts=1, test_runs=100",200,100,251.37,75.0,16.13,4,0.8826,0.0066,438.3
+RL,Convergence (smallGrid),smallGrid,Approximate Q-Learning,"ghosts=1, test_runs=100",400,100,251.37,75.0,16.13,4,1.9414,0.0067,438.3
+RL,Convergence (smallGrid),smallGrid,Approximate Q-Learning,"ghosts=1, test_runs=100",600,100,251.37,75.0,16.13,4,2.9671,0.0067,438.3
+RL,Convergence (smallGrid),smallGrid,Approximate Q-Learning,"ghosts=1, test_runs=100",800,100,251.37,75.0,16.13,4,3.8399,0.0067,438.3
+RL,Convergence (smallGrid),smallGrid,Approximate Q-Learning,"ghosts=1, test_runs=100",1000,100,251.37,75.0,16.13,4,4.6537,0.0068,438.3
+RL,"Scalability (30x30, 4 Ghosts)",complex_ghosts_30x30,Tabular Q-Learning,"ghosts=4, test_runs=30",0,30,-605.23,0.0,187.9,0,0.0,0.0,109.6
+RL,"Scalability (30x30, 4 Ghosts)",complex_ghosts_30x30,Tabular Q-Learning,"ghosts=4, test_runs=30",10,30,-633.0,0.0,202.67,763,1.8305,2.1135,130.5
+RL,"Scalability (30x30, 4 Ghosts)",complex_ghosts_30x30,Tabular Q-Learning,"ghosts=4, test_runs=30",25,30,-631.0,0.0,231.67,1912,4.6407,5.2455,133.1
+RL,"Scalability (30x30, 4 Ghosts)",complex_ghosts_30x30,Tabular Q-Learning,"ghosts=4, test_runs=30",50,30,-601.4,0.0,204.4,3616,9.0387,10.0905,131.9
+RL,"Scalability (30x30, 4 Ghosts)",complex_ghosts_30x30,Tabular Q-Learning,"ghosts=4, test_runs=30",100,30,-622.9,0.0,218.23,7307,17.9716,20.3191,137.7
+RL,"Scalability (30x30, 4 Ghosts)",complex_ghosts_30x30,Approximate Q-Learning,"ghosts=4, test_runs=30",0,30,-605.23,0.0,187.9,0,0.0,0.0,109.6
+RL,"Scalability (30x30, 4 Ghosts)",complex_ghosts_30x30,Approximate Q-Learning,"ghosts=4, test_runs=30",10,30,832.67,93.33,172.67,4,0.9486,0.0353,327.1
+RL,"Scalability (30x30, 4 Ghosts)",complex_ghosts_30x30,Approximate Q-Learning,"ghosts=4, test_runs=30",25,30,832.67,93.33,172.67,4,2.5254,0.0354,327.1
+RL,"Scalability (30x30, 4 Ghosts)",complex_ghosts_30x30,Approximate Q-Learning,"ghosts=4, test_runs=30",50,30,832.67,93.33,172.67,4,4.913,0.0354,327.1
+RL,"Scalability (30x30, 4 Ghosts)",complex_ghosts_30x30,Approximate Q-Learning,"ghosts=4, test_runs=30",100,30,832.67,93.33,172.67,4,9.6493,0.0354,327.1
